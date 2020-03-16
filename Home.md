@@ -32,6 +32,10 @@ Welcome to the KB-ASP wiki!
     * MoveFolder	フォルダを移動します。
     * OpenTextFile	ファイルを開きます。
 
+* InstrRev
+  * `InStrRev(strString, strSearch [, lngStart, lngCmp])`
+  * https://www.kanaya440.com/contents/script/vbs/function/string/instr_rev.html
+
 * LCID
   * You may use 3 type of LCID
   ```vb
