@@ -31,3 +31,13 @@ Welcome to the KB-ASP wiki!
     * MoveFile	ファイルを移動します。
     * MoveFolder	フォルダを移動します。
     * OpenTextFile	ファイルを開きます。
+
+* LCID
+  * You may use 3 type of LCID
+  ```vb
+  <%@ LCID=1033 ' Page declaration at first line%>
+  <%Session.LCID=1033 ' Set this session%>
+  <%Response.LCID=1033 ' Set below of this paragraph%>
+  ```
+  * LCID List : https://www.kanaya440.com/contents/script/vbs/others/lcid.html
+  * Session.LCID : https://www.w3schools.com/asp/prop_lcid.asp
