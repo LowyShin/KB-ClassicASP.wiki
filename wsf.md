@@ -8,8 +8,15 @@ The file for windows script(WScript)
 
 ### FileSystemObjects
 
+* ReadAll
+```vb
+set osfile = lwFso.GetFile(lwPathResult & "\os.txt").OpenAsTextStream
+OSName = osfile.ReadAll
+set osfile = nothing
+```
 * `object.OpenTextFile(filename[,mode][,option][,format])`
   * http://wsh.style-mods.net/ref_filesystemobject/opentextfile.htm
+
 * `object.CreateTextFile(filename[,option][,format])`
   * http://wsh.style-mods.net/ref_filesystemobject/createtextfile.htm
     * Drives	すべてのドライブ情報を含むDrives コレクションを返します。
