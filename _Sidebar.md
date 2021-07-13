@@ -1,3 +1,7 @@
+## Function
+
+* [DateAdd](https://github.com/LowyShin/KB-ClassicASP/blob/master/vbs/dateadd.md)
+
 ## [KnowledgeBase](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki)
 
 * [Markdown](https://github.com/LowyShin/KB-KnowledgeBaseHome/wiki/Markdown)
